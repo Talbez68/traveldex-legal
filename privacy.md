@@ -5,12 +5,17 @@ permalink: /privacy
 
 # TravelDex Privacy Policy
 
-_Last updated: 19 November 2026_
+_Last updated: 29 November 2026_
 
-TravelDex is a travel planner. We (the developer) do not run servers that receive your data, do not use analytics or advertising, and do not track you. The only exception is feedback you choose to send (see "Feedback" below).
+TravelDex is a travel planner. We (the developer) do not run servers that receive your trips, do not use analytics or advertising, and do not track you. The only exceptions are an account, if you choose to sign in (see "Your account" below), and feedback you choose to send (see "Feedback" below).
 
 ## Where your data is stored
 Your trips, places, photos you add, packing list, preferences and badges are stored on your iPhone (and your Apple Watch, if you use the TravelDex Watch app). If iCloud is turned on, Apple stores a copy in your private iCloud account so your devices stay in sync. We cannot see it.
+
+## Your account (optional)
+You can use TravelDex without an account. If you choose to sign in (on the first screen or in Settings → Account), with Apple, Google or an email and password, TravelDex creates an account for you with Firebase Authentication, a service run by Google for us. It stores your account ID, your email address (with Sign in with Apple, this can be Apple's private relay address if you choose "Hide My Email"), your name if Apple or Google provides it, which way you signed in, and when you created the account and last signed in. With email, Firebase stores a protected form of your password; we never see it. Firebase also receives your device's IP address when you sign in. We use this only to sign you in, and the developer can see your account's email and name in the Firebase console. Your trips, places and photos are not sent to your account; they stay on your devices and in your iCloud. Signing in with Google opens Google's sign-in page, and Google's privacy policy applies to it; signing in with Apple uses Apple's.
+
+You can sign out at any time. To delete your account, go to Settings → Account → Delete account: your account is deleted from Firebase straight away, and with Sign in with Apple, TravelDex also asks Apple to remove TravelDex's access to your Apple Account.
 
 ## Sharing a trip
 If you share a trip, the people you invite see and can edit that trip's name, dates, places, plans, notes, visits, flights and tips through Apple's iCloud sharing. If the trip is part of a group of trips, they also see the group's name and the invitation links of its other trips. Sharing a whole group (Share group) invites them to every trip in it, using the same people and permissions. On a shared trip whose packing is set to Pack together (the default once someone joins your trip), they also see and can edit its packing list: each item's name, category, bag, count, notes and a small copy of its photo, with who packed it. With Each packs their own, your packing list stays yours. Your other photos, preferences, badges and alert settings are never shared. You can stop sharing at any time from the trip's Share trip screen, or the group's Share group screen.
@@ -36,6 +41,8 @@ To look up places and plan your days, TravelDex sends the place's name, a link y
 - TikTok, only when you paste or share a TikTok link (to read the video's caption)
 - Google Places, in test versions only (photos, opening hours)
 
+If you sign in, TravelDex also contacts Firebase Authentication (identitytoolkit.googleapis.com, securetoken.googleapis.com) and, when you choose Google, Google's sign-in (accounts.google.com, oauth2.googleapis.com). See "Your account" above.
+
 These services have their own privacy policies. They only receive what's needed to answer each request.
 
 ## Feedback
@@ -48,7 +55,7 @@ Subscriptions and Trip Passes are handled by Apple. We never see your payment de
 TravelDex is not directed at children under 13.
 
 ## Deleting your data
-Delete a trip in the app, or delete the app. To remove the iCloud copy, go to Settings → [your name] → iCloud → Manage Storage → TravelDex. To have feedback you sent deleted sooner, email us roughly when you sent it and a few of its words (it isn't linked to your name, so that is how we find it), and we delete it within 30 days.
+Delete a trip in the app, or delete the app. To delete your account, use Settings → Account → Delete account. To remove the iCloud copy, go to Settings → [your name] → iCloud → Manage Storage → TravelDex. To have feedback you sent deleted sooner, email us roughly when you sent it and a few of its words (it isn't linked to your name, so that is how we find it), and we delete it within 30 days.
 
 ## Changes
 When TravelDex starts using your data in a new way, this page is updated first, with a new date above.
